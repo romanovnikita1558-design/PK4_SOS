@@ -1,0 +1,10 @@
+.venv/
+
+data_train/
+data_train.zip
+
+output/
+
+__pycache__/
+
+.ipynb_checkpoints/
